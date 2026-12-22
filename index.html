@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfolio and professional experience of Abhijit Shrikant Thombare, Senior MSBI Developer.">
+  <title>Abhijit Thombare | Senior MSBI Developer</title>
+  <style>
+    :root {
+      --ink: #172033;
+      --muted: #657187;
+      --accent: #2563eb;
+      --accent-dark: #1746a2;
+      --surface: #ffffff;
+      --page: #f4f7fb;
+      --line: #e3e9f2;
+      --soft: #edf4ff;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: var(--page); color: var(--ink);
+      font: 16px/1.65 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; }
+    header {
+      background: radial-gradient(circle at 85% 15%, #315da8 0, transparent 32%),
+                  linear-gradient(130deg, #101d36, #1b3158);
+      color: white; padding: 72px 0 58px;
+    }
+    nav { display:flex; justify-content:space-between; align-items:center; gap:20px; margin-bottom:58px; }
+    .brand { color:#fff; font-weight:750; letter-spacing:.02em; }
+    .navlinks { display:flex; gap:22px; flex-wrap:wrap; }
+    .navlinks a { color:#dbe7ff; font-size:.92rem; }
+    .eyebrow { color:#9fc0ff; text-transform:uppercase; letter-spacing:.16em; font-size:.78rem; font-weight:750; }
+    h1 { font-size:clamp(2.5rem, 7vw, 4.6rem); line-height:1.05; letter-spacing:-.045em; margin:12px 0 14px; }
+    .role { color:#d6e4ff; font-size:clamp(1.05rem, 2vw, 1.35rem); font-weight:550; }
+    .intro { max-width:760px; color:#e2eaf8; font-size:1.05rem; margin:22px 0 28px; }
+    .contact { display:flex; gap:12px 22px; flex-wrap:wrap; color:#e2eaf8; font-size:.95rem; }
+    .contact a { color:#fff; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:30px; }
+    .btn { display:inline-block; padding:11px 18px; border-radius:9px; font-weight:700; }
+    .btn-primary { background:#fff; color:#17345f; }
+    .btn-ghost { border:1px solid #8198bc; color:#fff; }
+    main { padding:34px 0 70px; }
+    section { margin:0 0 24px; }
+    .panel { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:clamp(22px, 4vw, 34px); box-shadow:0 8px 28px rgba(22,42,75,.045); }
+    .section-head { display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:20px; }
+    h2 { margin:0; font-size:1.45rem; letter-spacing:-.025em; }
+    .section-kicker { color:var(--muted); font-size:.86rem; }
+    .summary { color:#46536a; margin:0; max-width:900px; }
+    .skills { display:grid; grid-template-columns:repeat(3, 1fr); gap:14px; }
+    .skill { padding:17px; border:1px solid var(--line); border-radius:12px; background:#fcfdff; }
+    .skill h3 { margin:0 0 7px; font-size:1rem; }
+    .skill p { margin:0; color:var(--muted); font-size:.93rem; }
+    .timeline { display:grid; gap:18px; }
+    .job { position:relative; padding:0 0 18px 20px; border-left:2px solid #d8e5fb; }
+    .job:last-child { padding-bottom:0; }
+    .job:before { content:""; position:absolute; left:-7px; top:5px; width:12px; height:12px; background:var(--accent); border:3px solid white; border-radius:50%; box-shadow:0 0 0 1px #cbdcf8; }
+    .job-top { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; flex-wrap:wrap; }
+    .job h3 { margin:0; font-size:1.05rem; }
+    .job .position { color:#43516a; font-weight:600; }
+    .date { color:var(--muted); font-size:.88rem; white-space:nowrap; }
+    ul { padding-left:20px; margin:10px 0 0; color:#536078; }
+    li { margin:5px 0; }
+    .education { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .edu-card { border:1px solid var(--line); border-radius:12px; padding:17px; }
+    .edu-card h3 { margin:0 0 4px; font-size:1rem; }
+    .edu-card p { margin:0; color:var(--muted); font-size:.92rem; }
+    .certs { display:flex; flex-wrap:wrap; gap:10px; }
+    .cert { background:var(--soft); color:#214d91; padding:9px 13px; border-radius:999px; font-size:.9rem; font-weight:650; }
+    footer { color:var(--muted); text-align:center; padding:8px 0 34px; font-size:.88rem; }
+    @media (max-width:760px) {
+      header { padding-top:30px; }
+      nav { align-items:flex-start; margin-bottom:44px; flex-direction:column; }
+      .skills { grid-template-columns:1fr 1fr; }
+    }
+    @media (max-width:520px) {
+      .wrap { width:min(100% - 28px, 1080px); }
+      .skills, .education { grid-template-columns:1fr; }
+      .date { white-space:normal; }
+    }
+    @media print {
+      body { background:#fff; }
+      header { padding:28px 0; background:#fff; color:var(--ink); }
+      .eyebrow,.role,.intro,.contact,.contact a { color:var(--ink); }
+      nav,.actions { display:none; }
+      main { padding-top:12px; }
+      .panel { box-shadow:none; break-inside:avoid; }
+      a { color:inherit; }
+    }
+  </style>
+</head>
+<body>
+  <header id="top">
+    <div class="wrap">
+      <nav aria-label="Main navigation">
+        <a class="brand" href="#top">ABHIJIT THOMBARE</a>
+        <div class="navlinks">
+          <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a>
+        </div>
+      </nav>
+      <div class="eyebrow">Senior MSBI Developer</div>
+      <h1>Abhijit Shrikant<br>Thombare</h1>
+      <div class="role">SSIS · SSRS · SQL Server · Snowflake</div>
+      <p class="intro">IT professional with 16 years of overall software development experience, including 6 years in MSBI development. Experienced in data integration, reporting solutions, migration, performance tuning and technical delivery.</p>
+      <div class="contact">
+        <span>⌖ Pune, Maharashtra</span>
+        <a href="tel:+919975101340">☎ 9975 101 340</a>
+        <a href="mailto:abhijeet2005@gmail.com">✉ abhijeet2005@gmail.com</a>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="mailto:abhijeet2005@gmail.com">Get in touch</a>
+        <a class="btn btn-ghost" href="#experience">View experience</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="about" class="panel">
+      <div class="section-head"><h2>Professional summary</h2><span class="section-kicker">About me</span></div>
+      <p class="summary">Currently working as a Lead Consultant with responsibilities spanning MSBI and Snowflake delivery, technical mentoring and production issue management. Working knowledge of Power BI, Power BI Service, row-level and object-level security (RLS/OLS), Azure Data Factory and Microsoft Fabric. Experienced in banking, insurance and logistics domains, with strengths in client coordination, team leadership and delivery execution.</p>
+    </section>
+
+    <section id="skills" class="panel">
+      <div class="section-head"><h2>Core technical skills</h2><span class="section-kicker">Tools & capabilities</span></div>
+      <div class="skills">
+        <div class="skill"><h3>MSBI</h3><p>SSIS, SSRS</p></div>
+        <div class="skill"><h3>Database</h3><p>Microsoft SQL Server, SQL query development, query performance tuning</p></div>
+        <div class="skill"><h3>Reporting & BI</h3><p>SSRS report development and migration; basic knowledge of Power BI</p></div>
+        <div class="skill"><h3>Cloud & data</h3><p>Snowflake, Azure Data Factory (ADF), Azure fundamentals, Databricks basics</p></div>
+        <div class="skill"><h3>Other technologies</h3><p>VB 6.0, VBA, Control-M, UiPath Orchestrator</p></div>
+        <div class="skill"><h3>Delivery & leadership</h3><p>Technical mentoring, team coordination, client interaction, production support, Agile delivery</p></div>
+      </div>
+    </section>
+
+    <section id="experience" class="panel">
+      <div class="section-head"><h2>Professional experience</h2><span class="section-kicker">Career history</span></div>
+      <div class="timeline">
+        <article class="job">
+          <div class="job-top"><div><h3>Emergys Solutions Pvt. Ltd.</h3><div class="position">Lead Consultant · Pune</div></div><div class="date">August 2023 – Present</div></div>
+          <ul>
+            <li>Lead delivery activities involving MSBI (SSIS, SSRS) and Snowflake solutions.</li>
+            <li>Worked on migration of SSRS reports from SQL Server to the Snowflake database.</li>
+            <li>Provide technical guidance, mentoring and coaching to junior team members.</li>
+            <li>Manage production issues, coordinate resolution and ensure adherence to agreed service-level commitments.</li>
+            <li>Contribute to technical delivery and support activities across project assignments.</li>
+            <li>Worked on Power BI migration from SSRS with another client.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div class="job-top"><div><h3>Credence Resource Management</h3><div class="position">Database Developer · Pune</div></div><div class="date">August 2022 – August 2023</div></div>
+          <ul>
+            <li>Designed and maintained SQL Server database components for application and reporting requirements.</li>
+            <li>Developed and optimized SQL queries to improve database and reporting performance.</li>
+            <li>Worked on MSBI solutions using SSIS and SSRS, along with SSRS and Power BI reports for business stakeholders.</li>
+            <li>Provided technical support and mentoring to junior team members; managed production issues within SLAs.</li>
+            <li>Implemented Power BI data-level controls and led a team of five in production support.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div class="job-top"><div><h3>Atos Syntel India</h3><div class="position">Client Consultant · Pune</div></div><div class="date">April 2016 – July 2022</div></div>
+          <ul>
+            <li>Worked with international clients across insurance and related business applications, including the UA-Tenfold platform for property and personal insurance.</li>
+            <li>Developed SSIS packages from scratch and worked on SSRS reporting as part of legacy application migration initiatives.</li>
+            <li>Migrated Crystal Reports to SSRS, including unit testing and deployment of SSIS packages and SSRS reports.</li>
+            <li>Acted as a functional SME and technical analyst during technology migration, coordinating business and technical teams.</li>
+            <li>Led a team of 12 through requirement gathering and implementation; participated in and conducted process audits.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div class="job-top"><div><h3>Cognizant Technology</h3><div class="position">Associate – Projects · Pune</div></div><div class="date">May 2011 – April 2016</div></div>
+          <ul>
+            <li>Worked as an application developer for international clients, primarily in banking and logistics domains.</li>
+            <li>Developed SSIS packages from scratch and performed unit testing and deployment activities.</li>
+            <li>Supported SSIS and SSRS development and related application delivery activities.</li>
+            <li>Worked on the UA-Tenfold securities lending system; used Control-M for job scheduling and tracing.</li>
+            <li>Coordinated day-to-day team activities and served as a point of contact for client interactions.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div class="job-top"><div><h3>Software Solutions and Services</h3><div class="position">Senior Software Developer · Pune</div></div><div class="date">July 2010 – May 2011</div></div>
+          <ul>
+            <li>Developed VB 6.0 and VB.NET applications for real estate clients, including fixed-deposit record maintenance solutions.</li>
+            <li>Handled application installation, user support and end-user training.</li>
+          </ul>
+        </article>
+        <article class="job">
+          <div class="job-top"><div><h3>iCore IT Solutions Pvt. Ltd.</h3><div class="position">Junior Software Developer · Satara</div></div><div class="date">January 2006 – November 2007</div></div>
+          <ul>
+            <li>Developed VB 6.0 applications for banking clients to maintain system audit records.</li>
+            <li>Handled application installation, support and end-user training.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="education" class="panel">
+      <div class="section-head"><h2>Education</h2><span class="section-kicker">Academic background</span></div>
+      <div class="education">
+        <div class="edu-card"><h3>M.Sc. – Electronics</h3><p>Shivaji University, Kolhapur · 2002 – 2004</p></div>
+        <div class="edu-card"><h3>B.Sc. – Electronics</h3><p>Shivaji University, Sangli · 1999 – 2002</p></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="section-head"><h2>Certifications</h2><span class="section-kicker">Credentials</span></div>
+      <div class="certs">
+        <span class="cert">Microsoft Azure Fundamentals (AZ-900)</span>
+        <span class="cert">Certified ScrumMaster (CSM)</span>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap">© <span id="year">2026</span> Abhijit Shrikant Thombare · Built as a professional portfolio</div></footer>
+</body>
+</html>
